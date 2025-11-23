@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "ZendanyMusic",
-    "slug": "ZendanyMusic",
+    "name": "جبار رحمتی",
+    "slug": "jabar-rahmati-music",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/jabar.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
@@ -20,10 +20,16 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.azimi.jabarrahmatimusic"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ad35fd94-64ce-4e4d-8b9f-9487362e3339"
+      }
     }
   }
 }

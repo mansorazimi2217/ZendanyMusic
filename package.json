@@ -1,5 +1,5 @@
 {
-  "name": "zendanymusic",
+  "slug": "jabar-rahmati-music",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
@@ -9,7 +9,11 @@
     "web": "expo start --web"
   },
   "dependencies": {
+    "@expo/vector-icons": "^15.0.3",
+    "@react-native-community/slider": "5.0.1",
     "expo": "~54.0.25",
+    "expo-av": "^16.0.7",
+    "expo-linear-gradient": "~15.0.7",
     "expo-status-bar": "~3.0.8",
     "react": "19.1.0",
     "react-native": "0.81.5"
